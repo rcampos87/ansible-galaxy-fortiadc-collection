@@ -19,7 +19,7 @@ import json
 import os
 import re
 
-from ansible.module_utils.basic import to_text
+from ansible.module_utils.common.text.converters import to_text
 from ansible.errors import AnsibleConnectionFailure
 from ansible.module_utils.six.moves.urllib.error import HTTPError
 from ansible.plugins.httpapi import HttpApiBase
